@@ -6,7 +6,7 @@ A aplicação segue uma estratégia de *cache-aside*: consulta primeiro o banco 
 
 ## Tecnologias
 
-- **Java 21** & **Spring Boot**
+- **Java 27** & **Spring Boot**
 - **Spring Data JPA** & **PostgreSQL**
 - **Spring Cloud OpenFeign** (integração com ViaCEP)
 - **SpringDoc OpenAPI / Swagger UI**
